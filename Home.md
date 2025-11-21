@@ -1,17 +1,17 @@
 Bienvenido a la wiki del proyecto Ping Pong Retro, desarrollado en Java y Jack (Nand2Tetris). Este repositorio contiene dos implementaciones completas del juego: una versión moderna en Java y una versión de bajo nivel para la máquina virtual de Nand2Tetris.
 
-Objetivo
+## Objetivo
 
 El objetivo del proyecto es recrear un juego Pong totalmente funcional, aplicando principios de modelamiento, programación orientada a objetos y manipulación de gráficos por consola / VM.
 
-Componentes
+## Componentes
 
-Game — Controlador principal del juego.
+* Game — Controlador principal del juego.
 
-Player — Representación de cada paleta.
+* Player — Representación de cada paleta.
 
-Ball — Pelota del juego con colisiones físicas.
+* Ball — Pelota del juego con colisiones físicas.
 
-UI — Interfaz visual de textos y menú.
+* UI — Interfaz visual de textos y menú.
 
-Score — Control de puntajes y ganador.
+* Score — Control de puntajes y ganador.

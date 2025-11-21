@@ -1,4 +1,4 @@
-#Atributos
+# Atributos
 
 * Posición Y.
 
@@ -8,7 +8,7 @@
 
 * Tamaño.
 
-#Métodos principales
+# Métodos principales
 
 * setDirection(dir)
 
@@ -18,7 +18,7 @@
 
 * clear()
 
-#Comportamiento
+# Comportamiento
 
 1. El jugador nunca se sale de la pantalla.
 

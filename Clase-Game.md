@@ -26,12 +26,12 @@ Parámetros: width, height, maxScore
 
 ## Loop principal (explicado paso a paso)
 
-# 1. Mostrar menú inicial
+### 1. Mostrar menú inicial
 La UI pide al jugador escoger “Mejor de 10 / 20 / 30”.
 
-# 2. Reset inicial de la pelota y puntaje.
+### 2. Reset inicial de la pelota y puntaje.
 
-# 3. Inicio del ciclo infinito:
+### 3. Inicio del ciclo infinito:
 
 Input
 
@@ -41,7 +41,7 @@ Jugador 2: ↑ y ↓
 
 Se llama player.setDirection().
 
-# Actualización de jugadores
+### Actualización de jugadores
 
 player.update():
 
@@ -51,13 +51,13 @@ Calcula la nueva posición.
 
 La mantiene dentro de límites.
 
-# Detectar si la pelota salió
+### Detectar si la pelota salió
 
 Si la pelota tocó izquierda → punto para jugador 2
 Si tocó derecha → punto para jugador 1
 Luego ball.reset().
 
-# Actualizar pelota
+### Actualizar pelota
 
 ball.update():
 
@@ -67,13 +67,13 @@ Rebote en techo y piso
 
 Colisiones con palas
 
-# Colisión con Players
+### Colisión con Players
 
 Si se solapan y la pelota va hacia esa pala:
 
 invertir dx
 
-# Dibujar todo
+### Dibujar todo
 
 Jugadores
 
@@ -81,7 +81,7 @@ Pelota
 
 Puntaje
 
-# Comprobar ganador
+### Comprobar ganador
 
 Si alguien llega al maxScore, se muestra pantalla final.
 

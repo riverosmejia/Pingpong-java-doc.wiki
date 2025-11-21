@@ -6,7 +6,7 @@
 
 * Determina si alguien ganó mediante:
 
-* getWinner(maxScore)
+`getWinner(maxScore)`
 
 # Métodos:
 

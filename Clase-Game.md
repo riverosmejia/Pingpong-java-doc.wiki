@@ -1,4 +1,4 @@
-Descripción
+## Descripción
 
 La clase Game es el núcleo del sistema, encargada de:
 
@@ -9,3 +9,17 @@ La clase Game es el núcleo del sistema, encargada de:
 3. Procesar entrada del usuario.
 
 4. Gestionar colisiones, puntajes y estados del juego.
+
+## Inicialización
+
+La clase crea:
+
+player1, player2
+
+ball
+
+ui
+
+score
+
+Parámetros: width, height, maxScore

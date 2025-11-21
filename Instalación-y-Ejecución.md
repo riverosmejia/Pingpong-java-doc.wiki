@@ -13,7 +13,7 @@
 
 # Ejecución versión Jack
 
-1. Abrir el VM Emulator de Nand2Tetris [text](https://nand2tetris.github.io/web-ide/compiler).
+1. Abrir el VM Emulator de Nand2Tetris [link del compilador online](https://nand2tetris.github.io/web-ide/compiler).
 
 2. Cargar la carpeta /PONG-JACK/.
 
